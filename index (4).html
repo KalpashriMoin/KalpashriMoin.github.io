@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalpashri Moin | Python &amp; AI/ML Developer</title>
+<meta name="description" content="Portfolio of Kalpashri Moin, a Python developer in Pune building backend APIs, data automation and AI applications.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8fb;--card:#fff;--fg:#151a2d;--mute:#586079;--line:#e1e4ee;--acc:#3b48c9;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1220;--card:#171b2d;--fg:#eceefa;--mute:#a2a9c3;--line:#2a3049;--acc:#96a0ff;--on:#0f1220;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding-inline:20px}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.2;margin:0}
+a{color:var(--acc)}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:20px}
+nav a{text-decoration:none;color:var(--mute);margin-right:18px}nav b{font-family:'Space Grotesk',sans-serif}
+header{padding-block:64px 40px}h1{font-size:clamp(2.4rem,7vw,4rem);margin-bottom:16px}
+.lead{max-width:60ch;color:var(--mute);font-size:1.12rem}.role{color:var(--acc);font-weight:600;margin:0 0 8px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{border:1px solid var(--line);border-radius:8px;padding:10px 18px;text-decoration:none;color:var(--fg);background:var(--card);font-weight:500}
+.btn.main{background:var(--acc);color:var(--on);border-color:var(--acc)}
+section{padding-block:40px;border-top:1px solid var(--line)}h2{font-size:1.6rem;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card p{color:var(--mute)}.pts{padding-left:18px;font-size:.93rem}
+.st{display:inline-block;font-size:.75rem;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:0 10px;margin-bottom:10px}
+.tags{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.tags li{font-size:.8rem;border:1px solid var(--line);border-radius:6px;padding:2px 9px;color:var(--mute)}
+.row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:12px;margin-bottom:14px}.row h3{font-size:1rem}.row .tags{margin:0}
+.meta{color:var(--mute);margin:4px 0 12px}
+footer{padding-block:40px;border-top:1px solid var(--line);color:var(--mute)}
+@media(max-width:640px){.grid,.row{grid-template-columns:minmax(0,1fr)}header{padding-block:32px}}
+</style></head><body>
+<nav class="wrap"><b>Kalpashri Moin</b><div><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<main class="wrap">
+<header><p class="role">Python Developer · AI/ML · Pune, India</p><h1>I build backends, data automation and AI applications.</h1>
+<p class="lead">MCA graduate with a Python developer internship at Cummins India. I work with FastAPI, Django and Pandas, and I'm now building LLM agents and fine-tuning workflows.</p>
+<div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" href="https://drive.google.com/drive/folders/1iT-zh8DVy99VxdkzuRzjyJRrX_iCt8G5?usp=sharing">Python Developer resume</a><a class="btn" href="https://drive.google.com/drive/folders/1iT-zh8DVy99VxdkzuRzjyJRrX_iCt8G5?usp=sharing">AI/ML resume</a><a class="btn" href="https://github.com/KalpashriMoin">GitHub</a><a class="btn" href="https://www.linkedin.com/in/kalpashri-moin/">LinkedIn</a></div></header>
+<section id="experience"><h2>Experience</h2><h3>Python Developer Intern, Cummins India</h3><p class="meta">Pune · Jan 2026 to Jun 2026</p>
+<ul><li>Contributed to a Python automation solution for the Volume Link Discount Scheme (VLDS), reducing repetitive manual processing.</li>
+<li>Built Pandas workflows to ingest, clean, transform and validate large business datasets.</li>
+<li>Built a Tkinter desktop utility for internal users to submit and review scheme data.</li>
+<li>Worked with business stakeholders to turn requirements into technical solutions and documented the process.</li></ul></section>
+<section id="projects"><h2>Projects</h2><div class="grid"><article class="card"><h3>Inventory &amp; Order Management API</h3><p>REST backend for managing products, stock and orders.</p><ul class="pts"><li>JWT authentication and role-based access control</li><li>Transactional order processing to prevent overselling across 5 PostgreSQL tables</li><li>75% test coverage, run automatically in GitHub Actions</li></ul><ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Docker</li><li>PyTest</li></ul></article><article class="card"><h3>Crypto Price Tracker &amp; Alerts</h3><p>Web app and API that tracks live asset prices and emails users when their rules match.</p><ul class="pts"><li>Market data integration with retries and error handling</li><li>Celery and Redis alert engine with duplicate-alert prevention</li><li>Redis caching to reduce API calls</li></ul><ul class="tags"><li>Python</li><li>Django</li><li>DRF</li><li>Celery</li><li>Redis</li><li>PostgreSQL</li></ul></article><article class="card"><h3>Customer Support &amp; Operations Agent</h3><p>Stateful AI agent for e-commerce order tracking, cancellations and refund requests.</p><ul class="pts"><li>Tool calling against backend APIs</li><li>Business-rule checks, human approval steps and audit logging</li></ul><ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>Pydantic</li><li>PostgreSQL</li></ul></article><article class="card"><h3>Domain-Specific LLM Fine-Tuning</h3><p>Classifies support tickets by category, severity and component, with structured summaries.</p><ul class="pts"><li>Exploring LoRA/QLoRA fine-tuning</li><li>Comparing base and adapted models, with quantized inference and API deployment</li></ul><ul class="tags"><li>Python</li><li>PyTorch</li><li>Hugging Face</li><li>PEFT</li><li>LoRA</li><li>FastAPI</li></ul></article></div></section>
+<section id="skills"><h2>Skills</h2><div class="row"><h3>Languages</h3><ul class="tags"><li>Python</li><li>SQL</li><li>Java</li><li>JavaScript</li></ul></div><div class="row"><h3>Backend</h3><ul class="tags"><li>FastAPI</li><li>Django</li><li>DRF</li><li>REST APIs</li><li>SQLAlchemy</li><li>Celery</li></ul></div><div class="row"><h3>Data &amp; ML</h3><ul class="tags"><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Seaborn</li><li>Scikit-learn</li></ul></div><div class="row"><h3>Deep learning (foundational)</h3><ul class="tags"><li>TensorFlow</li><li>PyTorch</li></ul></div><div class="row"><h3>Generative AI</h3><ul class="tags"><li>LLM fundamentals</li><li>Prompt engineering</li><li>RAG fundamentals</li><li>AI agents</li></ul></div><div class="row"><h3>Databases</h3><ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li></ul></div><div class="row"><h3>Tools &amp; cloud</h3><ul class="tags"><li>Git</li><li>GitHub Actions</li><li>Docker</li><li>PyTest</li><li>AWS EC2</li><li>AWS S3</li><li>Streamlit</li><li>Tkinter</li></ul></div></section>
+<section id="education"><h2>Education and achievements</h2><div class="grid">
+<div class="card"><h3>Master of Computer Applications</h3><p>MIT World Peace University, Pune<br>2024 to 2026 · CGPA 8.23/10</p></div>
+<div class="card"><h3>Bachelor of Computer Science (BCA)</h3><p>Deogiri College, Aurangabad<br>2021 to 2024 · CGPA 8.7/10</p></div></div>
+<ul><li>Student of the Year Award for academic performance and co-curricular participation</li><li>Ideathon participant at MIT-WPU, presenting an AI-powered Smart Bin concept</li></ul></section>
+<section id="contact"><h2>Contact</h2><p>I'm open to Python, backend and AI/ML roles. Email me at <a href="mailto:kalpashrimoinpv15@gmail.com">kalpashrimoinpv15@gmail.com</a>.</p><p><a href="https://drive.google.com/drive/folders/1iT-zh8DVy99VxdkzuRzjyJRrX_iCt8G5?usp=sharing">View both resumes on Google Drive</a></p></section>
+</main><footer class="wrap">© 2026 Kalpashri Moin</footer></body></html>
